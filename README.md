@@ -25,7 +25,7 @@ Am lucrat după o regulă: înainte de fiecare analiză am scris ce cred că o s
 
 ## Datele
 
-Setul de date se numește „Berka” ([sursa](https://sorry.vse.cz/~berka/challenge/pkdd1999/berka.htm)) și conține date reale, anonimizate, ale unei bănci din Cehia, din perioada 1993–1998.
+Setul de date se numește „Berka” ([sursa](https://www.kaggle.com/datasets/marceloventura/the-berka-dataset)) și conține date reale, anonimizate, ale unei bănci din Cehia, din perioada 1993–1998.
 
 | Ce conține | Câte |
 |---|---|
