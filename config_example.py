@@ -1,0 +1,1 @@
+DB_PASSWORD = "parola_ta_aici"
