@@ -174,4 +174,4 @@ Am analizat genul doar ca să văd dacă există diferențe. Nu l-am pus în mod
 
 ---
 
-*Autor: [Numele tău] · [link LinkedIn]*
+*Autor: Ban Mihai  · www.linkedin.com/in/mihai-ban-data
