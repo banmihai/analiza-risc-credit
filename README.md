@@ -25,7 +25,7 @@ I followed one rule: before each analysis, I wrote down what I expected to find,
 
 ## The data
 
-The dataset is called "Berka" ([source](https://sorry.vse.cz/~berka/challenge/pkdd1999/berka.htm)) and contains real, anonymized data from a Czech bank, covering 1993–1998.
+The dataset is called "Berka" ([source](https://www.kaggle.com/datasets/marceloventura/the-berka-dataset)) and contains real, anonymized data from a Czech bank, covering 1993–1998.
 
 |What it contains|How many|
 |-|-|
