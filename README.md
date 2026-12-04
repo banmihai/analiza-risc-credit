@@ -13,7 +13,7 @@ The short answer is yes, to a good extent:
 * Age, gender and the area where the client lives made almost no difference.
 * The model I built at the end recognized 14 of the 19 unpaid loans it had never seen before.
 
-!\[What matters for risk](grafic_coeficienti.png)
+!\[What matters for risk\](grafic\_coeficienti.png)
 
 *Red: increases risk. Green: decreases risk. The longer the bar, the more it matters.*
 
