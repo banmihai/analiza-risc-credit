@@ -90,7 +90,7 @@ I compared the money in the account with the monthly payment, meaning how many p
 
 I split the loans into 4 equal groups, from the lowest monthly payments to the highest. The share of unpaid loans rises at every step.
 
-!\[Unpaid loan rate by monthly payment group](grafic\_rata\_lunara.png)
+![Unpaid loan rate by monthly payment group](grafic_rata_lunara.png)
 
 *Chart labels are in Romanian: the groups go from "Mica" (low) to "Foarte mare" (very high) monthly payment; the vertical axis is the share of unpaid loans.*
 
